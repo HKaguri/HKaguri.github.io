@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hkaguri.twa",
+        "sha256_cert_fingerprints": ["C1:A0:64:E6:A2:AB:47:0F:EF:2D:CB:5F:B4:0F:71:CE:D5:68:71:F8:8A:38:16:0E:94:DC:11:42:C4:55:A0:F3"]
+      }
+    }]
